@@ -15,7 +15,7 @@
   ],
   "builder": "Distribution::Builder::MakeFromJSON",
   "depends": [
-    "Math::Libgsl::Constants",
+    "Math::Libgsl::Constants:ver<0.0.14+>",
     "Distribution::Builder::MakeFromJSON"
   ],
   "description": "An interface to libgsl, the Gnu Scientific Library - Interpolation",
@@ -36,5 +36,5 @@
   ],
   "test-depends": [
   ],
-  "version": "0.1.1"
+  "version": "0.1.2"
 }
