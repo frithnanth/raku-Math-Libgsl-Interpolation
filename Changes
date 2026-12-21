@@ -1,6 +1,7 @@
 Revision history for Math-Libgsl-Interpolation
 
 {{$NEXT}}
+    - Add support for MacOS
 
 0.1.1  2024-02-05T12:00:44Z
     - Drop the obsolete .absolute call :-)
